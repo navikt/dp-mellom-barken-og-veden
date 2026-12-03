@@ -59,6 +59,9 @@ spec:
   gcp:
     sqlInstances:
       - type: POSTGRES_18
+        maintenance:
+          day: 2
+          hour: 4
         highAvailability: true
         diskAutoresize: true
         pointInTimeRecovery: true
