@@ -3,10 +3,8 @@ name: Build and deploy
 on:
   workflow_dispatch:
   push:
-    branches-ignore:
-      - 'dependabot/**'
-      - 'renovate/**'
-      - 'gh-readonly-queue/**'
+    branches:
+      - 'main'
 
 permissions:
   contents: "read"
