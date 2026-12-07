@@ -2,7 +2,7 @@ import de.undercouch.gradle.tasks.download.Download
 
 plugins {
     id("common")
-    id("ch.acanda.gradle.fabrikt") version "2.3.0"
+    id("ch.acanda.gradle.fabrikt") version "2.4.0"
     id("de.undercouch.download") version "5.7.0"
     `java-library`
 }
